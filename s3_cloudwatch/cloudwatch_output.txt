@@ -1,0 +1,9 @@
+{
+    "timestamp": "2026-06-13T06:50:07.881Z",
+    "bucket": "demo-s3-lakshmi",
+    "key": "test-log.txt.txt",
+    "event": "ObjectCreated:Put",
+    "file_size_bytes": 18,
+    "file_type": "text/plain",
+    "requester": "arn:aws:lambda:ap-south-1:009075573616:function:s3logstocloudwatch"
+}
